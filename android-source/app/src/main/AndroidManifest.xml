@@ -10,7 +10,8 @@
     <application
         android:allowBackup="false"
         android:label="STORE TỬ TẾ LIVE SCANNER"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:usesCleartextTraffic="true">
 
         <activity
             android:name=".MainActivity"
