@@ -8,8 +8,9 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="Store Tử Tế LIVE Scanner">
+        android:allowBackup="false"
+        android:label="STORE TỬ TẾ LIVE SCANNER"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -32,4 +33,5 @@
             android:exported="false" />
 
     </application>
+
 </manifest>
