@@ -1,0 +1,1 @@
+# Store Tử Tế LIVE Scanner\nAndroid prototype using MediaProjection + ML Kit OCR + optional overlay. Android will always ask the user to approve screen capture. OCR only reads visible pixels and may miss fast-scrolling comments.\n
